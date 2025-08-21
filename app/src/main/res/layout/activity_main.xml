@@ -15,14 +15,15 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical" >
+            android:orientation="vertical"
+            android:paddingBottom="80dp">
 
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                android:orientation="horizontal"
-                android:layout_marginTop="48dp"
                 android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="48dp"
+                android:orientation="horizontal"
 
                 >
 
@@ -30,33 +31,33 @@
                     android:id="@+id/textView3"
                     android:layout_width="wrap_content"
                     android:layout_height="50dp"
-                    android:background="@drawable/white_bg"
-                    android:padding="8dp"
-                    android:drawablePadding="8dp"
-                    android:drawableStart="@drawable/search_icon"
-                    android:ems="10"
-                    android:inputType="text"
                     android:layout_weight="1"
+                    android:background="@drawable/white_bg"
+                    android:drawableStart="@drawable/search_icon"
+                    android:drawablePadding="8dp"
+                    android:ems="10"
                     android:hint="@string/search_anything"
+                    android:inputType="text"
+                    android:padding="8dp"
                     android:textColor="@color/darkBrown"
-                    android:textColorHint="@color/darkBrown"/>
+                    android:textColorHint="@color/darkBrown" />
 
                 <ImageView
                     android:id="@+id/imageView2"
                     android:layout_width="50dp"
                     android:layout_height="50dp"
-                    android:background="@color/darkBrown"
-
-                    android:padding="12dp"
                     android:layout_marginStart="16dp"
+
+                    android:background="@color/darkBrown"
+                    android:padding="12dp"
 
                     app:srcCompat="@drawable/settings" />
             </LinearLayout>
 
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="match_parent"
-                android:layout_margin="16dp"
-                android:layout_height="wrap_content">
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp">
 
                 <com.google.android.material.imageview.ShapeableImageView
                     android:id="@+id/banner"
@@ -86,13 +87,12 @@
                 android:id="@+id/textView4"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="@string/Category"
-                android:textSize="18sp"
-                android:textStyle="bold"
-                android:textColor="@color/black"
                 android:layout_marginHorizontal="16dp"
                 android:layout_marginTop="16dp"
-                />
+                android:text="@string/Category"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:textStyle="bold" />
 
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="match_parent"
@@ -149,8 +149,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/see_all"
-                    android:textColor="@color/black"
-                    />
+                    android:textColor="@color/black" />
             </LinearLayout>
 
             <androidx.constraintlayout.widget.ConstraintLayout
@@ -229,6 +228,7 @@
                 </LinearLayout>
 
                 <LinearLayout
+                    android:id="@+id/cartBtn"
                     android:layout_width="0dp"
                     android:layout_height="match_parent"
                     android:layout_weight="0.2"

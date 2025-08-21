@@ -4,7 +4,8 @@ import androidx.lifecycle.LiveData
 import androidx.lifecycle.ViewModel
 import com.example.coffeeshop.domain.BannerModel
 import com.example.coffeeshop.domain.CategoryModel
-import com.example.coffeeshop.domain.ItemModel
+
+import com.example.coffeeshop.domain.ItemsModel
 import com.example.coffeeshop.repository.MainRepository
 
 class MainViewModel:ViewModel() {
@@ -20,7 +21,11 @@ class MainViewModel:ViewModel() {
 
     }
 
-    fun loadPopular(): LiveData<MutableList<ItemModel>> {
+    fun loadPopular(): LiveData<MutableList<ItemsModel>> {
         return repository.loadPopular()
     }
+    fun loadItemCategory(categoryId: String): LiveData<MutableList<ItemsModel>> {
+        return repository.loadItemCategory(categoryId)
+    }
+
 }

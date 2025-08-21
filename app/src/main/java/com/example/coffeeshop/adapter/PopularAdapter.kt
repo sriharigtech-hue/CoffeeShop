@@ -1,14 +1,16 @@
 package com.example.coffeeshop.adapter
 
 import android.content.Context
+import android.content.Intent
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
+import com.example.coffeeshop.activity.DetailActivity
 import com.example.coffeeshop.databinding.ViewholderPopularBinding
-import com.example.coffeeshop.domain.ItemModel
+import com.example.coffeeshop.domain.ItemsModel
 
-class PopularAdapter(val items: MutableList<ItemModel>) :RecyclerView.Adapter<PopularAdapter.Viewholder>() {
+class PopularAdapter(val items: MutableList<ItemsModel>) :RecyclerView.Adapter<PopularAdapter.Viewholder>() {
 
    lateinit var context: Context
 
@@ -24,8 +26,15 @@ class PopularAdapter(val items: MutableList<ItemModel>) :RecyclerView.Adapter<Po
 
     override fun onBindViewHolder(holder: PopularAdapter.Viewholder, position: Int) {
         holder.binding.titleTXT.text = items[position].title
-        holder.binding.priceTXT.text = items[position].price.toString()
+        holder.binding.priceTXT.text = "$"+items[position].price.toString()
         Glide.with(context).load(items[position].picUrl[0]).into(holder.binding.pic)
+
+
+        holder.itemView.setOnClickListener {
+            val intent = Intent(context,DetailActivity::class.java)
+            intent.putExtra("object",items[position])
+            context.startActivity(intent)
+        }
 
     }
 

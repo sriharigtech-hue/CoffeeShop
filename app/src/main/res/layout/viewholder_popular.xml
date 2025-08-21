@@ -60,5 +60,5 @@
 
 
         app:layout_constraintBottom_toBottomOf="@+id/imageView4"
-        app:layout_constraintStart_toStartOf="@+id/tittleTXT" />
+        app:layout_constraintStart_toStartOf="@+id/titleTXT" />
 </androidx.constraintlayout.widget.ConstraintLayout>
